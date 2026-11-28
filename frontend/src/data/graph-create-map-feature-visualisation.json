@@ -17808,6 +17808,7 @@
         "resetBarHighlight",
         "showDetailPanel",
         "detailGroupMode",
+        "syncDetailToggle",
         "detailRowHtml",
         "buildDetailTable",
         "openScheduleDetail",

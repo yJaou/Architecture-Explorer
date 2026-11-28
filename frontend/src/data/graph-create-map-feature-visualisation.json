@@ -8698,6 +8698,7 @@
         "check_session_staff_clash",
         "get_record_number_patients",
         "get_scheduled_patient_numbers_for_staff",
+        "working_date",
         "report_builder_button",
         "report_keyword_matches",
         "sort_report_rows",

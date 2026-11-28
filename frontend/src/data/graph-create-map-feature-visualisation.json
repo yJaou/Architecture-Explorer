@@ -17807,6 +17807,8 @@
         "applyBarHighlight",
         "resetBarHighlight",
         "showDetailPanel",
+        "detailGroupMode",
+        "detailRowHtml",
         "buildDetailTable",
         "openScheduleDetail",
         "setGroupMode",

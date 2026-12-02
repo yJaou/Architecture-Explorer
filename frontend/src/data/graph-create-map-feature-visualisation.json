@@ -581,6 +581,7 @@
       ],
       "functions": [
         "__construct",
+        "codeLabel",
         "isAuthenticated",
         "isConfigured",
         "usingLocalData",
@@ -589,6 +590,7 @@
         "getPdo",
         "localAvailableNow",
         "searchMedicationsLocal",
+        "searchHealthCanada",
         "searchConditionsLocal",
         "matchRows",
         "buildBooleanQuery",
@@ -626,7 +628,8 @@
       "feature": "NHS Integration",
       "classes": [],
       "functions": [
-        "nhs_cond_respond"
+        "nhs_cond_respond",
+        "nhs_with_code_labels"
       ],
       "imports": []
     },
@@ -637,7 +640,8 @@
       "feature": "NHS Integration",
       "classes": [],
       "functions": [
-        "nhs_med_respond"
+        "nhs_med_respond",
+        "nhs_with_code_labels"
       ],
       "imports": []
     },
@@ -6987,6 +6991,37 @@
         "show_answers",
         "show_added_date",
         "show_updated_date"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Terminology/Health_canada_drugs.class.php",
+      "name": "Health_canada_drugs.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Health_canada_drugs"
+      ],
+      "functions": [
+        "has_drugs",
+        "last_import",
+        "is_due",
+        "refresh",
+        "build_entries",
+        "replace_drugs",
+        "finish",
+        "import_row",
+        "download",
+        "extract",
+        "read_csv",
+        "make_work_dir",
+        "remove_dir",
+        "ingredient_name",
+        "strength_text",
+        "number_text",
+        "unit_text",
+        "title_case",
+        "sentence_case"
       ],
       "imports": []
     },
@@ -14023,6 +14058,19 @@
       "imports": []
     },
     {
+      "id": "httpdocs/includes/terminology_text.php",
+      "name": "terminology_text.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "terminology_text",
+        "terminology_code_prefix",
+        "terminology_text_json"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/includes/visitSummaryPrompt.php",
       "name": "visitSummaryPrompt.php",
       "type": "PHP",
@@ -19897,6 +19945,15 @@
     {
       "id": "httpdocs_private/cron_scripts/create_reoccurable_task_records.php",
       "name": "create_reoccurable_task_records.php",
+      "type": "PHP",
+      "feature": "Scheduled Tasks",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs_private/cron_scripts/health_canada_drugs.php",
+      "name": "health_canada_drugs.php",
       "type": "PHP",
       "feature": "Scheduled Tasks",
       "classes": [],

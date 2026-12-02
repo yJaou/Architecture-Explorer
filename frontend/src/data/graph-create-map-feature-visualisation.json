@@ -303,6 +303,19 @@
       "imports": []
     },
     {
+      "id": "demo/scripts/remove_mrq_demo.php",
+      "name": "remove_mrq_demo.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "say",
+        "fail",
+        "count_rows"
+      ],
+      "imports": []
+    },
+    {
       "id": "demo/scripts/seed_app_review.php",
       "name": "seed_app_review.php",
       "type": "PHP",

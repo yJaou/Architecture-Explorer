@@ -5915,6 +5915,13 @@
         "medication_time_options",
         "normalise_task_med_time",
         "normalise_task_ended_date",
+        "dose_units",
+        "normalise_dose_quantity",
+        "normalise_dose_unit",
+        "dose_label",
+        "guess_dose_unit",
+        "dose_unit_rules",
+        "task_details_has_dose_columns",
         "task_details_has_nhs_columns",
         "save_service_task_details"
       ],
@@ -8893,6 +8900,8 @@
         "get_record_number_patients",
         "get_scheduled_patient_numbers_for_staff",
         "working_date",
+        "service_task_dose_field_html",
+        "service_task_doses_from_post",
         "report_builder_button",
         "report_keyword_matches",
         "sort_report_rows",
@@ -14508,7 +14517,9 @@
         "get_or_create_patient_checkin_qr",
         "validate_patient_checkin_qr",
         "consume_patient_checkin_qr",
-        "get_patient_number_from_session_number"
+        "get_patient_number_from_session_number",
+        "medication_dose_label_for",
+        "medication_note_with_dose"
       ],
       "imports": []
     },

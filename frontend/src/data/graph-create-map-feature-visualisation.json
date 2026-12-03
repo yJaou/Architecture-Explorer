@@ -619,8 +619,10 @@
         "localAvailableNow",
         "searchMedicationsLocal",
         "searchHealthCanada",
+        "searchCanadaConditions",
         "searchConditionsLocal",
         "matchRows",
+        "bindOrder",
         "buildBooleanQuery",
         "expand",
         "getAccessToken",
@@ -7023,6 +7025,35 @@
         "show_answers",
         "show_added_date",
         "show_updated_date"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Terminology/Canada_conditions.class.php",
+      "name": "Canada_conditions.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Canada_conditions"
+      ],
+      "functions": [
+        "has_credentials",
+        "has_conditions",
+        "last_import",
+        "is_due",
+        "refresh",
+        "preview",
+        "access_token",
+        "current_release",
+        "fetch_conditions",
+        "read_concept",
+        "expand",
+        "fhir_get",
+        "request",
+        "replace_conditions",
+        "set_version",
+        "finish",
+        "import_row"
       ],
       "imports": []
     },
@@ -20004,6 +20035,15 @@
     {
       "id": "httpdocs_private/cron_scripts/cache_medicines.php",
       "name": "cache_medicines.php",
+      "type": "PHP",
+      "feature": "Scheduled Tasks",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs_private/cron_scripts/canada_conditions.php",
+      "name": "canada_conditions.php",
       "type": "PHP",
       "feature": "Scheduled Tasks",
       "classes": [],

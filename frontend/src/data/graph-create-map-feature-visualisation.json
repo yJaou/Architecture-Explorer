@@ -4584,6 +4584,7 @@
         "nice_max",
         "columns_svg",
         "bars_svg",
+        "bars_table",
         "render"
       ],
       "imports": []
@@ -4627,6 +4628,7 @@
         "fields",
         "clean_settings",
         "value",
+        "formatted",
         "render"
       ],
       "imports": []
@@ -4764,6 +4766,7 @@
         "classes",
         "get",
         "starting_point",
+        "starting_period",
         "group_order",
         "palette"
       ],
@@ -4930,6 +4933,8 @@
         "status_options",
         "fields",
         "status_of",
+        "is_overdue",
+        "scheduled_minutes",
         "status_label",
         "visits",
         "render"
@@ -5030,6 +5035,7 @@
         "tables_ready",
         "new_number",
         "empty_definition",
+        "default_period",
         "decode_definition",
         "normalise_definition",
         "font_options",
@@ -18005,6 +18011,7 @@
         "getAllocationSummaryPreviewParams",
         "refreshAllocationSummaryPreview",
         "updateVisitDateDayLabel",
+        "scheduleReportBuilderLink",
         "applyChartView"
       ],
       "imports": []

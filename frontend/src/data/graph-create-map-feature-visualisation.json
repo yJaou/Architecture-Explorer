@@ -10458,7 +10458,8 @@
       "feature": "AI Core",
       "classes": [],
       "functions": [
-        "organisation_details"
+        "organisation_details",
+        "organisation_details_saved"
       ],
       "imports": []
     },

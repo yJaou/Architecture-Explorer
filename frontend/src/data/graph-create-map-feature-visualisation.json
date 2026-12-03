@@ -16649,6 +16649,7 @@
         "dashboard_session_scheduled_timestamp",
         "dashboard_format_duration",
         "dashboard_staff_tip",
+        "dashboard_chart_key",
         "dashboard_completed_late_minutes",
         "dashboard_session_is_not_completed",
         "resetDashboardVisitChartHighlight",

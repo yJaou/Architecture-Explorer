@@ -8693,6 +8693,7 @@
         "schedule_timing_flags",
         "schedule_timing_flag_classes",
         "schedule_timing_grace_mins",
+        "visit_late_after_mins",
         "schedule_timing_amount",
         "schedule_visit_timing",
         "schedule_timing_badge",
@@ -15254,6 +15255,7 @@
       "feature": "Scheduling",
       "classes": [],
       "functions": [
+        "visit_lateness_allowance_mins",
         "get_visit_lateness_payload",
         "get_visit_lateness_bool"
       ],

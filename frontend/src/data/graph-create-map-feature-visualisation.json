@@ -4514,6 +4514,7 @@
         "display_day",
         "display_minutes",
         "display_clock",
+        "display_stamp",
         "people_names"
       ],
       "imports": []
@@ -4554,6 +4555,7 @@
         "description",
         "required_permissions",
         "follows",
+        "column_options",
         "fields",
         "render"
       ],
@@ -4710,6 +4712,8 @@
         "follows",
         "fields",
         "css",
+        "chart_html",
+        "everyone",
         "render"
       ],
       "imports": []
@@ -4766,6 +4770,7 @@
         "classes",
         "get",
         "starting_point",
+        "starting_people",
         "starting_period",
         "group_order",
         "palette"
@@ -4887,6 +4892,8 @@
         "description",
         "required_permissions",
         "follows",
+        "type_options",
+        "column_options",
         "fields",
         "render"
       ],
@@ -4937,7 +4944,8 @@
         "scheduled_minutes",
         "status_label",
         "visits",
-        "render"
+        "render",
+        "cards_html"
       ],
       "imports": []
     },

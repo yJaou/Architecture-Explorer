@@ -18298,7 +18298,6 @@
         "scheduleOpenStaffPicker",
         "scheduleFilterStaffPicker",
         "scheduleFilterPatientRows",
-        "scheduleFillNameList",
         "scheduleFilterStaffRows",
         "scheduleFilterRowsByName",
         "scheduleLinkedSet",
@@ -18362,7 +18361,17 @@
         "position",
         "openPanel",
         "closePanel",
-        "init"
+        "init",
+        "uniqueSorted",
+        "fromRows",
+        "fromDayVisits",
+        "fromDayStaff",
+        "ensurePanel",
+        "place",
+        "render",
+        "choose",
+        "move",
+        "sourceOf"
       ],
       "imports": []
     },

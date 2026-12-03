@@ -9416,6 +9416,23 @@
       "imports": []
     },
     {
+      "id": "httpdocs/includes/id_card_design.php",
+      "name": "id_card_design.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "id_card_design_defaults",
+        "id_card_design",
+        "id_card_logo_path",
+        "id_card_logo_url",
+        "id_card_app_logo_exists",
+        "id_card_back_text",
+        "id_card_design_save"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/includes/imports/care_plan_task_names.php",
       "name": "care_plan_task_names.php",
       "type": "PHP",
@@ -18774,12 +18791,26 @@
       "imports": []
     },
     {
+      "id": "httpdocs/pages/staff/id_card_design_panel.php",
+      "name": "id_card_design_panel.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "apply"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/pages/staff/id_cards.php",
       "name": "id_cards.php",
       "type": "PHP",
       "feature": "Other",
       "classes": [],
       "functions": [
+        "id_card_container_attributes",
+        "render_id_card_front",
+        "render_id_card_back",
         "render_id_cards_preview",
         "updateClearSelectionLink",
         "submitCardsForm"

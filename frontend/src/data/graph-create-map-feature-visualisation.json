@@ -404,6 +404,20 @@
       "imports": []
     },
     {
+      "id": "demo/scripts/shift_mrq_demo.php",
+      "name": "shift_mrq_demo.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "say",
+        "fail",
+        "rows",
+        "run"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/api/database/backup.php",
       "name": "backup.php",
       "type": "PHP",

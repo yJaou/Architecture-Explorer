@@ -4752,6 +4752,31 @@
         "description",
         "follows",
         "forms",
+        "summary_cards",
+        "required_permissions",
+        "permissions_for",
+        "form_options",
+        "fields",
+        "standing",
+        "render"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Report_builder/Block_quality_records.class.php",
+      "name": "Block_quality_records.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Block_quality_records"
+      ],
+      "functions": [
+        "type",
+        "label",
+        "group",
+        "icon",
+        "description",
+        "follows",
         "required_permissions",
         "permissions_for",
         "fields",
@@ -4771,6 +4796,7 @@
         "classes",
         "get",
         "starting_point",
+        "quality_recipe",
         "starting_people",
         "starting_period",
         "group_order",

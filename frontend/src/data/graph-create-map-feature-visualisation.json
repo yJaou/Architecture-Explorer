@@ -13723,6 +13723,20 @@
       "imports": []
     },
     {
+      "id": "httpdocs/includes/person_tooltip.php",
+      "name": "person_tooltip.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "person_tooltip_attr",
+        "pesc",
+        "buildPersonTooltip",
+        "positionPersonTooltip"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/includes/questionnaires/questionnaire_form.php",
       "name": "questionnaire_form.php",
       "type": "PHP",
@@ -18010,9 +18024,6 @@
         "hideTooltip",
         "withinRect",
         "showTooltipFor",
-        "pesc",
-        "buildPersonTooltip",
-        "positionPersonTooltip",
         "nesc",
         "notePreview",
         "parkNativeTitle",

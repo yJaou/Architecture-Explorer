@@ -4578,6 +4578,7 @@
         "follows",
         "sources",
         "required_permissions",
+        "people_sources",
         "permissions_for",
         "fields",
         "buckets",
@@ -4946,6 +4947,26 @@
         "visits",
         "render",
         "cards_html"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Report_builder/People_figures.class.php",
+      "name": "People_figures.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "People_figures"
+      ],
+      "functions": [
+        "kinds",
+        "filter_fields",
+        "filter_options",
+        "where",
+        "rows",
+        "series",
+        "over_time",
+        "profile_gaps"
       ],
       "imports": []
     },
@@ -15570,6 +15591,7 @@
         "openApplicantModal",
         "openFieldModal",
         "setChartViewJS",
+        "peopleReportBuilderLink",
         "applyChartView",
         "escHtml",
         "toggleApplicantsReportPeriodInputs",
@@ -17284,6 +17306,7 @@
         "resetCompletenessChart",
         "clearBarSelection",
         "setChartViewJS",
+        "peopleReportBuilderLink",
         "applyChartView",
         "showDetailPanel",
         "filterDetailByName",
@@ -18964,6 +18987,7 @@
         "applyBarHighlight",
         "resetBarHighlight",
         "setChartViewJS",
+        "peopleReportBuilderLink",
         "applyChartView",
         "updateCompletenessForBar",
         "resetCompletenessChart",

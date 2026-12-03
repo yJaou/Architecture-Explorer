@@ -426,7 +426,8 @@
         "say",
         "fail",
         "rows",
-        "run"
+        "run",
+        "make_previous_day_late"
       ],
       "imports": []
     },

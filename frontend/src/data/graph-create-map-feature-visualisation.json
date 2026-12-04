@@ -16801,7 +16801,8 @@
         "dashboard_session_is_not_completed",
         "resetDashboardVisitChartHighlight",
         "setDashboardVisitChartHighlight",
-        "filterDashboardVisitList"
+        "filterDashboardVisitList",
+        "clearDashboardVisitFilter"
       ],
       "imports": []
     },

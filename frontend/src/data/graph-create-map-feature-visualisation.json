@@ -9372,6 +9372,15 @@
       "imports": []
     },
     {
+      "id": "httpdocs/includes/help/pages/dashboard-tabs.php",
+      "name": "dashboard-tabs.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
       "id": "httpdocs/includes/help/pages/dashboard-week-and-carers.php",
       "name": "dashboard-week-and-carers.php",
       "type": "PHP",

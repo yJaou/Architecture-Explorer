@@ -279,6 +279,15 @@
       "imports": []
     },
     {
+      "id": "demo/help_manual/build_html.php",
+      "name": "build_html.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
       "id": "demo/help_video/dashboard/seed_week.php",
       "name": "seed_week.php",
       "type": "PHP",
@@ -9105,6 +9114,22 @@
       "imports": []
     },
     {
+      "id": "httpdocs/includes/help/help_manual.php",
+      "name": "help_manual.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "help_manual_sections",
+        "help_manual_h",
+        "help_manual_text",
+        "help_manual_picture",
+        "help_manual_html",
+        "help_manual_css"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/includes/help/help_styles.php",
       "name": "help_styles.php",
       "type": "PHP",
@@ -16444,6 +16469,15 @@
     {
       "id": "httpdocs/pages/help/view_help.php",
       "name": "view_help.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/help/view_help_manual.php",
+      "name": "view_help_manual.php",
       "type": "PHP",
       "feature": "Other",
       "classes": [],

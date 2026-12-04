@@ -16953,7 +16953,9 @@
         "setDashboardVisitChartHighlight",
         "filterDashboardVisitList",
         "clearDashboardVisitFilter",
-        "clear"
+        "clear",
+        "bringIntoView",
+        "light"
       ],
       "imports": []
     },

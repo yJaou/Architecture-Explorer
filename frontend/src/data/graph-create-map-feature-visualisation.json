@@ -16952,7 +16952,8 @@
         "resetDashboardVisitChartHighlight",
         "setDashboardVisitChartHighlight",
         "filterDashboardVisitList",
-        "clearDashboardVisitFilter"
+        "clearDashboardVisitFilter",
+        "clear"
       ],
       "imports": []
     },

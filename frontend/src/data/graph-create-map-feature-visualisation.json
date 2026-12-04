@@ -9123,6 +9123,9 @@
         "help_manual_sections",
         "help_manual_h",
         "help_manual_text",
+        "help_manual_brand",
+        "help_manual_watermark_tile",
+        "help_manual_brand_bar",
         "help_manual_picture",
         "help_manual_html",
         "help_manual_css"

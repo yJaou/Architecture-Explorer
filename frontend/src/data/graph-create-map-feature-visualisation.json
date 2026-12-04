@@ -2935,6 +2935,55 @@
       "imports": []
     },
     {
+      "id": "httpdocs/classes/Dashboard_builder/Dashboard_sections.class.php",
+      "name": "Dashboard_sections.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Dashboard_sections"
+      ],
+      "functions": [
+        "allowed_types",
+        "block_class",
+        "width_options",
+        "period_options",
+        "period_labels",
+        "resolve_period",
+        "uses_period",
+        "empty_definition",
+        "decode_definition",
+        "clean_tab_name",
+        "normalise_definition",
+        "find_section",
+        "palette",
+        "render_section",
+        "period_words"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Dashboard_builder/Dashboard_store.class.php",
+      "name": "Dashboard_store.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Dashboard_store"
+      ],
+      "functions": [
+        "tables_ready",
+        "new_number",
+        "tabs_for",
+        "get_tab",
+        "create_tab",
+        "save_tab",
+        "delete_tab",
+        "move_tab",
+        "last_tab",
+        "remember_tab"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/classes/Database_connect.class.php",
       "name": "Database_connect.class.php",
       "type": "PHP",
@@ -5096,6 +5145,7 @@
         "letterhead_html",
         "block_html",
         "report_html",
+        "screen_css",
         "css"
       ],
       "imports": []
@@ -16009,6 +16059,38 @@
       ]
     },
     {
+      "id": "httpdocs/pages/dashboard/_dashboard_helpers.php",
+      "name": "_dashboard_helpers.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "dashboard_csrf_ok",
+        "dashboard_valid_date"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/dashboard/_dashboard_tabs.php",
+      "name": "_dashboard_tabs.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/dashboard/dashboard_api.php",
+      "name": "dashboard_api.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "dashboard_json"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/pages/database/_schema_tools_style.php",
       "name": "_schema_tools_style.php",
       "type": "PHP",
@@ -20584,6 +20666,23 @@
         "write_xlsx",
         "read_csv_text",
         "write_workbook"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs_private/tests/dashboard_builder/run_tests.php",
+      "name": "run_tests.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Test_group"
+      ],
+      "functions": [
+        "test_group",
+        "check",
+        "__construct",
+        "check_page_access",
+        "access"
       ],
       "imports": []
     },

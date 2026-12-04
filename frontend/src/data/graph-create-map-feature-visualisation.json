@@ -279,6 +279,19 @@
       "imports": []
     },
     {
+      "id": "demo/help_video/dashboard/seed_week.php",
+      "name": "seed_week.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "say",
+        "rows",
+        "insert_row"
+      ],
+      "imports": []
+    },
+    {
       "id": "demo/scripts/apply_mrq_conditions.php",
       "name": "apply_mrq_conditions.php",
       "type": "PHP",
@@ -9276,6 +9289,15 @@
       "name": "daily-schedule.php",
       "type": "PHP",
       "feature": "AI Core",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/includes/help/pages/dashboard-week-and-carers.php",
+      "name": "dashboard-week-and-carers.php",
+      "type": "PHP",
+      "feature": "Other",
       "classes": [],
       "functions": [],
       "imports": []

@@ -18431,6 +18431,7 @@
         "scheduleStaffHours",
         "scheduleShowMoreStaff",
         "scheduleDayStaffRows",
+        "scheduleStaffTip",
         "scheduleRenderDayStaff",
         "scheduleShowCarerWeek",
         "scheduleSidebarTab",

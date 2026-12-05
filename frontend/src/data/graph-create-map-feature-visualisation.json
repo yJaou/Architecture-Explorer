@@ -7369,6 +7369,7 @@
         "show_training_instructions",
         "show_document_management",
         "show_staff_type_numbers",
+        "show_staff_position_numbers",
         "show_training_added_date",
         "show_due"
       ],
@@ -14387,6 +14388,23 @@
         "terminology_text",
         "terminology_code_prefix",
         "terminology_text_json"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/includes/training_positions.php",
+      "name": "training_positions.php",
+      "type": "PHP",
+      "feature": "AI Core",
+      "classes": [],
+      "functions": [
+        "training_positions_by_type",
+        "training_csv_list",
+        "training_applies_to",
+        "training_applies_to_person",
+        "training_positions_from_post",
+        "training_staff_types_picker",
+        "sync"
       ],
       "imports": []
     },

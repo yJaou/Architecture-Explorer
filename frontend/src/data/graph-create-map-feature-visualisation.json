@@ -18407,6 +18407,8 @@
         "scheduleVisitsClock",
         "scheduleShowMoreVisits",
         "scheduleRenderDayVisits",
+        "scheduleVisitsNowMinutes",
+        "scheduleVisitsNowNextStart",
         "scheduleStaffHours",
         "scheduleShowMoreStaff",
         "scheduleRenderDayStaff",

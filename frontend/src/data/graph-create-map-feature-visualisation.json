@@ -14137,11 +14137,35 @@
         "scheduleTravelTimeText",
         "scheduleTravelWarningHtml",
         "scheduleTravelAdjustChooserHtml",
+        "scheduleTravelAnyOptionSolves",
+        "scheduleTravelOverrideHtml",
+        "scheduleTravelOverrideTicked",
         "scheduleTravelAdjustOptionHtml",
         "scheduleTravelAdjustDetailHtml",
         "scheduleSelectedAdjustPlan",
         "scheduleAnimateTravelShift",
         "scheduleApplyTravelShift"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/includes/schedule_undo.php",
+      "name": "schedule_undo.php",
+      "type": "PHP",
+      "feature": "Scheduling",
+      "classes": [],
+      "functions": [
+        "schedule_undo_session_row",
+        "schedule_undo_times",
+        "schedule_undo_find_created_session",
+        "schedule_undo_oneoff_slots_covering",
+        "schedule_undo_hold_shift",
+        "schedule_undo_take_shift",
+        "schedule_undo_save",
+        "schedule_undo_clear",
+        "schedule_undo_available",
+        "schedule_undo_flag_is_true",
+        "schedule_undo_apply"
       ],
       "imports": []
     },
@@ -18302,6 +18326,15 @@
       "imports": []
     },
     {
+      "id": "httpdocs/pages/schedule/undo_last_change.php",
+      "name": "undo_last_change.php",
+      "type": "PHP",
+      "feature": "Scheduling",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
       "id": "httpdocs/pages/schedule/view_patient_schedule.php",
       "name": "view_patient_schedule.php",
       "type": "PHP",
@@ -18355,6 +18388,8 @@
         "toggleScheduleFocus",
         "handleScheduleFullscreenChange",
         "seamlessToast",
+        "seamlessUndoToast",
+        "hide",
         "extractRedirectUrl",
         "toastFromUrl",
         "cleanUrl",
@@ -18422,6 +18457,8 @@
         "getDropSessionTimes",
         "clearDropSlotPreviews",
         "updateDropSlotPreview",
+        "scheduleUndoWithShiftField",
+        "scheduleUndoLast",
         "allocateDraggedServiceToStaff",
         "rescheduleDraggedServiceOnOwnRow",
         "scheduleMoveDialog",
@@ -18466,6 +18503,7 @@
         "duplicateDateChanged",
         "ensureScheduleModalStyles",
         "scheduleConfirm",
+        "syncButtons",
         "scheduleTimeFromEvent",
         "scheduleMountOverlay",
         "scheduleOpenAvailabilityModal",

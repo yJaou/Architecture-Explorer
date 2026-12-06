@@ -17538,6 +17538,7 @@
         "dbMapFilterOn",
         "dbVisitOnMap",
         "syncNotLiveMarkers",
+        "mapFilterNote",
         "dbSyncMapToFilter",
         "render",
         "suPopup",

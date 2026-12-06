@@ -17570,6 +17570,7 @@
       "classes": [],
       "functions": [
         "map_attach_unread",
+        "map_geocode_home",
         "map_place_carer_homes",
         "map_place_patient_homes"
       ],

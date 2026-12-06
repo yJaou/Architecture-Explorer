@@ -17529,6 +17529,7 @@
         "mapCarerStatusText",
         "mapPatientStatusText",
         "idleDotIcon",
+        "resetMapView",
         "syncNotLiveMarkers",
         "render",
         "suPopup",

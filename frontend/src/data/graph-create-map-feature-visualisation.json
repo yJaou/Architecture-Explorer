@@ -17526,6 +17526,7 @@
         "refreshMapSelection",
         "infoTipHtml",
         "mapDayVisitsHtml",
+        "showPopupRowTip",
         "mapShowPersonDay",
         "bindInfoTip",
         "mapPeopleStatus",

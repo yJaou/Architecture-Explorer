@@ -17539,6 +17539,8 @@
         "dbFocusCarer",
         "dbOpenVisit",
         "renderDayboard",
+        "popPlace",
+        "dbCarerCard",
         "load"
       ],
       "imports": []

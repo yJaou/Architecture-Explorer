@@ -3122,6 +3122,158 @@
       "imports": []
     },
     {
+      "id": "httpdocs/classes/Finance/Bank_holidays.class.php",
+      "name": "Bank_holidays.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Bank_holidays"
+      ],
+      "functions": [
+        "region_label",
+        "for_year",
+        "easter_sunday",
+        "nth_weekday",
+        "shift",
+        "england_wales",
+        "ontario"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Finance/Finance_store.class.php",
+      "name": "Finance_store.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Finance_store"
+      ],
+      "functions": [
+        "pdo",
+        "new_number",
+        "tables_ready",
+        "rate_cards",
+        "rate_card",
+        "default_card",
+        "clean_card",
+        "save_card",
+        "archive_card",
+        "card_usage",
+        "staff_pay_rows",
+        "effective_staff_pay",
+        "save_staff_pay",
+        "funder_billing_rows",
+        "save_funder_billing",
+        "patient_billing_rows",
+        "save_patient_billing",
+        "bank_holidays",
+        "add_bank_holiday",
+        "remove_bank_holiday",
+        "fill_bank_holidays",
+        "setting_defaults",
+        "settings",
+        "save_settings"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Finance/Invoice_runs.class.php",
+      "name": "Invoice_runs.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Invoice_runs"
+      ],
+      "functions": [
+        "status_label",
+        "all_runs",
+        "run",
+        "invoices",
+        "invoice",
+        "invoice_lines",
+        "create",
+        "has_issued",
+        "delete_draft",
+        "adjust_invoice",
+        "issue",
+        "set_paid",
+        "void",
+        "refresh_totals",
+        "calculate"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Finance/Pay_runs.class.php",
+      "name": "Pay_runs.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Pay_runs"
+      ],
+      "functions": [
+        "status_label",
+        "all_runs",
+        "run",
+        "lines",
+        "line",
+        "visits",
+        "check_period",
+        "create",
+        "delete_draft",
+        "set_status",
+        "adjust_line",
+        "calculate"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Finance/Period_visits.class.php",
+      "name": "Period_visits.class.php",
+      "type": "PHP",
+      "feature": "Scheduling",
+      "classes": [
+        "Period_visits"
+      ],
+      "functions": [
+        "is_cancelled",
+        "happened",
+        "calc_visit",
+        "load",
+        "patients",
+        "staff",
+        "funders",
+        "funder_name"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/classes/Finance/Rate_calculator.class.php",
+      "name": "Rate_calculator.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Rate_calculator"
+      ],
+      "functions": [
+        "class_label",
+        "option_rate",
+        "in_night",
+        "minutes_from",
+        "booked_window",
+        "billable_window",
+        "rounded_minutes",
+        "price",
+        "price_cancelled",
+        "merge_parts",
+        "distance",
+        "salary_fraction",
+        "weeks_in",
+        "floor_div"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/classes/Funder/Funder.class.php",
       "name": "Funder.class.php",
       "type": "PHP",
@@ -16424,6 +16576,179 @@
       "imports": []
     },
     {
+      "id": "httpdocs/pages/finance/_finance_download.php",
+      "name": "_finance_download.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "fin_csv_send"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/_finance_helpers.php",
+      "name": "_finance_helpers.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "fin_h",
+        "fin_csrf_field",
+        "fin_csrf_ok",
+        "fin_redirect",
+        "fin_flash",
+        "fin_currency_symbol",
+        "fin_money",
+        "fin_hours",
+        "fin_distance_unit",
+        "fin_clock",
+        "fin_parts_text",
+        "fin_status_pill",
+        "fin_period",
+        "fin_stylesheet",
+        "fin_tabs",
+        "fin_staff_names",
+        "fin_patient_names",
+        "fin_funder_names",
+        "fin_card_summary"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/bank_holidays.php",
+      "name": "bank_holidays.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/edit_rate_card.php",
+      "name": "edit_rate_card.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "money",
+        "refresh"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/finance_settings.php",
+      "name": "finance_settings.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/funder_billing.php",
+      "name": "funder_billing.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "fin_charge_select"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/invoice.php",
+      "name": "invoice.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/invoice_run.php",
+      "name": "invoice_run.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/invoice_run_csv.php",
+      "name": "invoice_run_csv.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/invoice_runs.php",
+      "name": "invoice_runs.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/pay_run.php",
+      "name": "pay_run.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/pay_run_csv.php",
+      "name": "pay_run_csv.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/pay_run_staff.php",
+      "name": "pay_run_staff.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/pay_runs.php",
+      "name": "pay_runs.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/rates.php",
+      "name": "rates.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "fin_card_table"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/finance/staff_pay.php",
+      "name": "staff_pay.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
       "id": "httpdocs/pages/forgot_password.php",
       "name": "forgot_password.php",
       "type": "PHP",
@@ -20796,6 +21121,25 @@
         "widget_columns",
         "migration_history_rows",
         "audit_log_text"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs_private/tests/finance/run_tests.php",
+      "name": "run_tests.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "extends"
+      ],
+      "functions": [
+        "db",
+        "test_group",
+        "check",
+        "seed",
+        "card",
+        "classes",
+        "visit"
       ],
       "imports": []
     },

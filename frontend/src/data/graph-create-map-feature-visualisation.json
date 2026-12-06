@@ -17528,6 +17528,7 @@
         "mapDayVisitsHtml",
         "showPopupRowTip",
         "mapShowPersonDay",
+        "infoTipDayHtml",
         "bindInfoTip",
         "mapPeopleStatus",
         "mapCarerStatusText",

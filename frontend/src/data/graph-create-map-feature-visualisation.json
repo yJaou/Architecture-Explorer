@@ -14438,6 +14438,22 @@
       "imports": []
     },
     {
+      "id": "httpdocs/includes/task_icon_picker.php",
+      "name": "task_icon_picker.php",
+      "type": "PHP",
+      "feature": "Scheduled Tasks",
+      "classes": [],
+      "functions": [
+        "task_icon_directory",
+        "task_icon_is_picture",
+        "task_icon_library",
+        "task_icon_chosen_from_post",
+        "task_icon_file_can_be_deleted",
+        "task_icon_picker_html"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/includes/task_listing_helpers.php",
       "name": "task_listing_helpers.php",
       "type": "PHP",

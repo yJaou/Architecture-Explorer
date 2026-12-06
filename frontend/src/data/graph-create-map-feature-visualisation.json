@@ -17564,7 +17564,8 @@
       "classes": [],
       "functions": [
         "map_attach_unread",
-        "map_place_carer_homes"
+        "map_place_carer_homes",
+        "map_place_patient_homes"
       ],
       "imports": []
     },

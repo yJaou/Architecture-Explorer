@@ -17446,6 +17446,7 @@
         "showAllVisits",
         "attachVisitRowClicks",
         "showPatientDayVisits",
+        "mapNameLabel",
         "houseLetter",
         "getSameAddrTip",
         "sameAddrHot",

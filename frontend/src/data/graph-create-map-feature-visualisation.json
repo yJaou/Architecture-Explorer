@@ -17545,6 +17545,7 @@
         "dbSyncMapToFilter",
         "render",
         "suPopup",
+        "mapVisitCancelled",
         "dbState",
         "dbHM",
         "dbPatientName",

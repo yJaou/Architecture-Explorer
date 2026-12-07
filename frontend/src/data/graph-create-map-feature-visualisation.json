@@ -17433,6 +17433,7 @@
         "drawProgressRoute",
         "drawConnection",
         "connVisitTimes",
+        "mapRoleTag",
         "connNameLabel",
         "soloShow",
         "soloSuPopup",

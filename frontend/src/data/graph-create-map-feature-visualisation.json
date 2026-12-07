@@ -17432,6 +17432,8 @@
         "routeArrowMarker",
         "drawProgressRoute",
         "drawConnection",
+        "connVisitTimes",
+        "connNameLabel",
         "soloShow",
         "soloSuPopup",
         "soloCarerPopup",

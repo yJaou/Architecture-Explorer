@@ -17434,6 +17434,7 @@
         "drawConnection",
         "connVisitTimes",
         "mapRoleTag",
+        "mapLabelHtml",
         "connNameLabel",
         "soloShow",
         "soloSuPopup",

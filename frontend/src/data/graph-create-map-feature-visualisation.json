@@ -366,7 +366,9 @@
       "functions": [
         "say",
         "fail",
-        "count_rows"
+        "count_rows",
+        "demo_rows",
+        "demo_count"
       ],
       "imports": []
     },

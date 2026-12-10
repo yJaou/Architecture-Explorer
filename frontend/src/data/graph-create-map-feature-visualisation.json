@@ -6121,6 +6121,39 @@
       "imports": []
     },
     {
+      "id": "httpdocs/classes/Secure_files/Secure_file_store.class.php",
+      "name": "Secure_file_store.class.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [
+        "Secure_file_store"
+      ],
+      "functions": [
+        "__construct",
+        "tables_ready",
+        "key",
+        "encrypt_file",
+        "write",
+        "decrypt_file",
+        "verify",
+        "read_full",
+        "path",
+        "clean_name",
+        "refusal",
+        "add",
+        "total_bytes",
+        "seal",
+        "unseal",
+        "readable",
+        "files",
+        "file",
+        "record_download",
+        "mark_used",
+        "delete"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/classes/Service/Service.class.php",
       "name": "Service.class.php",
       "type": "PHP",
@@ -19096,6 +19129,52 @@
       "imports": []
     },
     {
+      "id": "httpdocs/pages/secure_files/_secure_files_access.php",
+      "name": "_secure_files_access.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "secure_files_stop"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/secure_files/download_secure_file.php",
+      "name": "download_secure_file.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/secure_files/upload_secure_file.php",
+      "name": "upload_secure_file.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [],
+      "imports": []
+    },
+    {
+      "id": "httpdocs/pages/secure_files/view_secure_files.php",
+      "name": "view_secure_files.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "sf_h",
+        "sf_size",
+        "sf_done",
+        "finish",
+        "add",
+        "next",
+        "done"
+      ],
+      "imports": []
+    },
+    {
       "id": "httpdocs/pages/services/add_service.php",
       "name": "add_service.php",
       "type": "PHP",
@@ -21323,6 +21402,17 @@
         "run_pipeline",
         "find_change",
         "snapshot_table"
+      ],
+      "imports": []
+    },
+    {
+      "id": "httpdocs_private/tests/secure_files/run_tests.php",
+      "name": "run_tests.php",
+      "type": "PHP",
+      "feature": "Other",
+      "classes": [],
+      "functions": [
+        "check"
       ],
       "imports": []
     },
